@@ -1,0 +1,14 @@
+{
+  "name": "college_management",
+  "version": "1.0.0",
+  "description": "College Management System",
+  "main": "display.js",
+  "scripts": {
+    "start": "node display.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "mysql2": "^3.22.5"
+  }
+}
